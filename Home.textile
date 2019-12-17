@@ -1,4 +1,5 @@
 Welcome to the File Naming Tool wiki!
 These pages will provide a step by step tutorial in using the file naming tool with a controlled vocabulary.
+!https://github.com/buildvoc/FileNaming/blob/master/Buildvoc%20semantic%20vocabulary%20for%20the%20built%20environment.tif!
 
 
