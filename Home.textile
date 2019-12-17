@@ -1,0 +1,4 @@
+Welcome to the File Naming Tool wiki!
+These pages will provide a step by step tutorial in using the file naming tool with a controlled vocabulary.
+
+
